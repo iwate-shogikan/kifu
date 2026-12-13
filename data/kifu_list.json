@@ -1463,13 +1463,6 @@
     "dir": "kif"
   },
   {
-    "file": "22Jan07.KIF",
-    "title": "22Jan07",
-    "players": "",
-    "date": "",
-    "dir": "kif"
-  },
-  {
     "file": "20240215中塚岡島.kif",
     "title": "第67期　岩手王座戦中央地区予選4回戦",
     "players": "中塚祐樹二段(盛岡) vs 岡島正人三段(盛岡)",
@@ -5432,13 +5425,6 @@
     "dir": "盛岡北支部棋譜倉庫"
   },
   {
-    "file": "2021岩手王座決勝.KIF",
-    "title": "決勝",
-    "players": "三段　昆　隆志(盛岡) vs 三段　岩崎唯人(盛岡)",
-    "date": "",
-    "dir": "盛岡北支部棋譜倉庫"
-  },
-  {
     "file": "20230113morimori.kif",
     "title": "20230113morimori",
     "players": "morikita06 vs morikita15",
@@ -5747,16 +5733,16 @@
     "dir": "盛岡北支部棋譜倉庫"
   },
   {
-    "file": "20230407morimori.kif",
-    "title": "20230407morimori",
-    "players": "morikita06 vs morikita04",
+    "file": "20230407moriTaku.kif",
+    "title": "20230407moriTaku",
+    "players": "morikita14 vs Takumi917",
     "date": "2023-04-07",
     "dir": "盛岡北支部棋譜倉庫"
   },
   {
-    "file": "20230407moriTaku.kif",
-    "title": "20230407moriTaku",
-    "players": "morikita14 vs Takumi917",
+    "file": "20230407morimori.kif",
+    "title": "20230407morimori",
+    "players": "morikita06 vs morikita04",
     "date": "2023-04-07",
     "dir": "盛岡北支部棋譜倉庫"
   },
@@ -5796,6 +5782,13 @@
     "dir": "盛岡北支部棋譜倉庫"
   },
   {
+    "file": "20230421moriTaku.kif",
+    "title": "20230421moriTaku",
+    "players": "morikita06 vs Takumi917",
+    "date": "2023-04-21",
+    "dir": "盛岡北支部棋譜倉庫"
+  },
+  {
     "file": "20230421morisiwa.kif",
     "title": "20230421morisiwa",
     "players": "morikita14 vs siwasibu01",
@@ -5806,13 +5799,6 @@
     "file": "20230421morisiwa2.kif",
     "title": "20230421morisiwa2",
     "players": "morikita04 vs siwasibu02",
-    "date": "2023-04-21",
-    "dir": "盛岡北支部棋譜倉庫"
-  },
-  {
-    "file": "20230421moriTaku.kif",
-    "title": "20230421moriTaku",
-    "players": "morikita06 vs Takumi917",
     "date": "2023-04-21",
     "dir": "盛岡北支部棋譜倉庫"
   },
@@ -5845,6 +5831,13 @@
     "dir": "盛岡北支部棋譜倉庫"
   },
   {
+    "file": "20230512Takumori.kif",
+    "title": "20230512Takumori",
+    "players": "Takumi917 vs morikita16",
+    "date": "2023-05-12",
+    "dir": "盛岡北支部棋譜倉庫"
+  },
+  {
     "file": "20230512morimori.kif",
     "title": "20230512morimori",
     "players": "morikita14 vs morikita04",
@@ -5855,13 +5848,6 @@
     "file": "20230512siwamori.kif",
     "title": "20230512siwamori",
     "players": "siwasibu01 vs morikita06",
-    "date": "2023-05-12",
-    "dir": "盛岡北支部棋譜倉庫"
-  },
-  {
-    "file": "20230512Takumori.kif",
-    "title": "20230512Takumori",
-    "players": "Takumi917 vs morikita16",
     "date": "2023-05-12",
     "dir": "盛岡北支部棋譜倉庫"
   },

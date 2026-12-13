@@ -1,0 +1,49 @@
+
+name: Generate Kifu Index
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - 'data/**/*.kif'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+
+      - name: Generate kifu list
+        run: python generate_kifu_list.py
+
+      - name: Generate index
+        run: python generate_index_with_search.py
+
+      - name: Commit generated files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add data/kifu_list.json index.html
+
+          if git diff --cached --quiet; then
+            echo "No generated changes."
+            exit 0
+          fi
+
+          git commit -m "Auto-generate kifu index"
+          git push
